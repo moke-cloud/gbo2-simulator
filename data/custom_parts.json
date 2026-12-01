@@ -1,6 +1,6 @@
 {
-  "version": "h1231a5a4f519",
-  "totalParts": 164,
+  "version": "h2f9f38bc99f2",
+  "totalParts": 166,
   "parts": [
     {
       "name": "射撃強化プログラム",
@@ -1868,6 +1868,21 @@
       "ticketCost": 0
     },
     {
+      "name": "衝撃分散装甲［耐ビーム］",
+      "level": 1,
+      "rarity": 3,
+      "category": "defense",
+      "slots": {
+        "close": 3,
+        "mid": 3,
+        "long": 2
+      },
+      "description": "ビーム属性の兵装による攻撃を受けた際、一度の攻撃で受けるダメージが最大HPの8%以上の場合、そのダメージを25%軽減。8%未満の場合は10%軽減。なお、同時に複数のダメージを与える兵装の場合は、各ダメージに対して判定を行う。",
+      "effects": [],
+      "dpCost": 0,
+      "ticketCost": 0
+    },
+    {
       "name": "高性能走行制御機構",
       "level": 1,
       "rarity": 1,
@@ -2189,6 +2204,34 @@
         {
           "type": "thruster",
           "value": 7
+        }
+      ],
+      "dpCost": 0,
+      "ticketCost": 0
+    },
+    {
+      "name": "謎の電子回路",
+      "level": 1,
+      "rarity": 3,
+      "category": "mobility",
+      "slots": {
+        "close": 1,
+        "mid": 2,
+        "long": 1
+      },
+      "description": "旋回性能、スピード、高速移動が3増加する。作戦開始から4分経過すると、射撃補正、格闘補正が5増加する効果へ切り替わる。本パーツは一部のカスタムパーツにある同時装備不可の制限を受けない。",
+      "effects": [
+        {
+          "type": "boost_speed",
+          "value": 3
+        },
+        {
+          "type": "shooting_correction",
+          "value": 5
+        },
+        {
+          "type": "melee_correction",
+          "value": 5
         }
       ],
       "dpCost": 0,
