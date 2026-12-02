@@ -1,5 +1,5 @@
 {
- "version": "he30cf9a5277e",
+ "version": "hb937543d6045",
  "source": "atwiki battle-operation2 機体ページ武装表 (parse_ms_weapons.py 自動抽出)。属性=table_weapon_* div id、連撃/格闘方向補正=機体ページ表、備考は原文保全。",
  "weapons": {
   "ブルーディスティニー2号機": [
@@ -98,52 +98,52 @@
     }
    },
    {
-    "name": "頭部バルカン［後期型］",
+    "name": "BD2号機用頭部バルカン",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 67,
-     "2": 70,
-     "3": 73,
-     "4": 77
+     "1": 75,
+     "2": 85,
+     "3": 95,
+     "4": 105
     },
     "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/よろけ値：2%/頭部補正：1.1倍/脚部・背部補正：1.2倍/シールド補正：0.1倍/拠点補正：0.1倍",
-    "magazine": 30,
-    "rangeM": 150,
-    "staggerValue": 2,
-    "chargeable": false,
-    "special": {},
-    "modes": null
-   },
-   {
-    "name": "胸部マシンガンx2",
-    "category": "shooting",
-    "attribute": "ballistic",
-    "power": {
-     "1": 56,
-     "2": 58,
-     "3": 61,
-     "4": 64
-    },
-    "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/二発同時発射/よろけ値：4% x2（25HIT）",
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：6%（17HIT）",
     "magazine": 30,
     "rangeM": 200,
-    "staggerValue": 4,
+    "staggerValue": 6,
     "chargeable": false,
     "special": {},
     "modes": null
    },
    {
-    "name": "腹部マイクロミサイル",
+    "name": "BD2号機用胸部マシンガンx2",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 400,
-     "2": 425,
-     "3": 450,
-     "4": 475
+     "1": 65,
+     "2": 75,
+     "3": 85,
+     "4": 95
+    },
+    "hits": 1,
+    "notes": "二発同時発射/移動射撃可/ブースト射撃可/よろけ値：5% x2",
+    "magazine": 30,
+    "rangeM": 250,
+    "staggerValue": 5,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "BD2号機用腹部マイクロミサイル",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 450,
+     "2": 500,
+     "3": 550,
+     "4": 600
     },
     "hits": 1,
     "notes": "移動射撃可/ブースト射撃可/ひるみ有/よろけ値：35%（3HIT）",
@@ -168,7 +168,7 @@
      "5": 1440
     },
     "hits": 1,
-    "notes": "移動射撃可/ひるみ有/集束可/集束時よろけ有/集束時間：4秒/倍率：1.375倍/非集束よろけ値：8%/集束よろけ値：30%/局部補正：1.2倍（1.1倍）/シールド補正：1.1倍（1.1倍）",
+    "notes": "移動射撃可/ひるみ有/集束可/集束時よろけ有/集束時間：4秒/倍率：1.375倍/よろけ値：8%（30%）/局部補正：1.2倍（1.1倍）/シールド補正：1.1倍（1.1倍）/スキル「能力UP「EXAM」（Y）」対応",
     "rangeM": 400,
     "staggerValue": 8,
     "chargeable": true,
@@ -199,6 +199,48 @@
     ]
    },
    {
+    "name": "陸戦型ガンダム用ビーム・ライフル（BD3）",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 2262,
+     "2": 2375,
+     "3": 2488,
+     "4": 2601,
+     "5": 2714
+    },
+    "hits": 1,
+    "notes": "移動射撃可/ひるみ有/集束可/集束時よろけ有/集束時間：2.4秒/倍率：1.375倍/よろけ値：11%（42%）/局部補正：1.2倍（1.1倍）/シールド補正：1.1倍（1.1倍）",
+    "rangeM": 400,
+    "staggerValue": 11,
+    "chargeable": true,
+    "special": {},
+    "modes": [
+     {
+      "key": "normal",
+      "label": "非集束",
+      "power": {
+       "1": 2262,
+       "2": 2375,
+       "3": 2488,
+       "4": 2601,
+       "5": 2714
+      }
+     },
+     {
+      "key": "charged",
+      "label": "集束",
+      "power": {
+       "1": 3110,
+       "2": 3263,
+       "3": 3419,
+       "4": 3572,
+       "5": 3727
+      }
+     }
+    ]
+   },
+   {
     "name": "100mmマシンガン［改良型］",
     "category": "shooting",
     "attribute": "ballistic",
@@ -209,10 +251,29 @@
      "4": 197
     },
     "hits": 1,
-    "notes": "移動射撃可/よろけ値：7%（15HIT）/局部補正：1.2倍/シールド補正：0.3倍",
+    "notes": "移動射撃可/よろけ値：7%（15HIT）/局部補正：1.2倍/シールド補正：0.3倍/スキル「能力UP「EXAM」（Y）」対応",
     "magazine": 40,
     "rangeM": 250,
     "staggerValue": 7,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "100mmマシンガン［改良型］（BD3）",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 189,
+     "2": 198,
+     "3": 207,
+     "4": 216
+    },
+    "hits": 1,
+    "notes": "移動射撃可/よろけ値：9%（12HIT）/局部補正：1.2倍/シールド補正：0.3倍",
+    "magazine": 40,
+    "rangeM": 250,
+    "staggerValue": 9,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -248,56 +309,56 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.5
     }
    },
    {
-    "name": "頭部バルカン［後期型］",
+    "name": "BD3号機用頭部バルカン",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 67,
-     "2": 70,
-     "3": 73,
-     "4": 77
+     "1": 80,
+     "2": 90,
+     "3": 100,
+     "4": 110
     },
     "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/よろけ値：2%/頭部補正：1.1倍/脚部・背部補正：1.2倍/シールド補正：0.1倍/拠点補正：0.1倍",
-    "magazine": 30,
-    "rangeM": 150,
-    "staggerValue": 2,
-    "chargeable": false,
-    "special": {},
-    "modes": null
-   },
-   {
-    "name": "胸部マシンガンx2",
-    "category": "shooting",
-    "attribute": "ballistic",
-    "power": {
-     "1": 56,
-     "2": 58,
-     "3": 61,
-     "4": 64
-    },
-    "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/二発同時発射/よろけ値：4%（25HIT）",
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：6%（17HIT）",
     "magazine": 30,
     "rangeM": 200,
-    "staggerValue": 4,
+    "staggerValue": 6,
     "chargeable": false,
     "special": {},
     "modes": null
    },
    {
-    "name": "腹部マイクロミサイル",
+    "name": "BD3号機用胸部マシンガンx2",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 400,
-     "2": 425,
-     "3": 450,
-     "4": 475
+     "1": 70,
+     "2": 80,
+     "3": 90,
+     "4": 100
+    },
+    "hits": 1,
+    "notes": "二発同時発射/移動射撃可/ブースト射撃可/よろけ値：5% x2",
+    "magazine": 30,
+    "rangeM": 250,
+    "staggerValue": 5,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "BD3号機用腹部マイクロミサイル",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 450,
+     "2": 550,
+     "3": 650,
+     "4": 750
     },
     "hits": 1,
     "notes": "移動射撃可/ブースト射撃可/ひるみ有/よろけ値：35%（3HIT）",
@@ -688,16 +749,35 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 2200,
-     "2": 2310,
-     "3": 2420,
-     "4": 2530,
-     "5": 2640
+     "1": 2300,
+     "2": 2500,
+     "3": 2700,
+     "4": 2900,
+     "5": 3100
     },
     "hits": 1,
-    "notes": "移動射撃可/即撃ちよろけ有/よろけ値：10%/局部補正：0.8倍/シールド補正：1.5倍",
-    "rangeM": 350,
-    "staggerValue": 10,
+    "notes": "移動射撃可/即撃ちよろけ有/よろけ値：30%/局部補正：0.8倍/シールド補正：1.5倍",
+    "rangeM": 400,
+    "staggerValue": 30,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "ビーム・バズーカ［改修型］［速射］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 900,
+     "2": 1050,
+     "3": 1200,
+     "4": 1350,
+     "5": 1500
+    },
+    "hits": 2,
+    "notes": "2発連続発射/移動射撃可/よろけ値：35% x2/ビーム・バズーカ［改修型］に付属/武装Lvは機体Lv依存",
+    "rangeM": 400,
+    "staggerValue": 35,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -773,7 +853,7 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.6
     }
    },
    {
@@ -781,10 +861,10 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 1050,
-     "2": 1100,
-     "3": 1150,
-     "4": 1250
+     "1": 1200,
+     "2": 1300,
+     "3": 1400,
+     "4": 1600
     },
     "hits": 1,
     "notes": "移動射撃可/ブースト射撃可/即撃ちよろけ有/ASL（自動照準補正）有/よろけ値：10%",
@@ -21191,22 +21271,22 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.6
     }
    },
    {
-    "name": "頭部バルカン［改修型］",
+    "name": "［近接戦仕様］用頭部バルカン",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 70,
-     "2": 73
+     "1": 125,
+     "2": 150
     },
     "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/よろけ値：2%（50HIT）/頭部補正：1.1倍/脚部補正：1.2倍/シールド補正：0.1倍/拠点補正：0.1倍",
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：7%（15HIT）/頭部補正：1.1倍/脚部補正：1.2倍/シールド補正：0.1倍/拠点補正：0.1倍",
     "magazine": 60,
     "rangeM": 150,
-    "staggerValue": 2,
+    "staggerValue": 7,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -21216,11 +21296,11 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2200,
-     "2": 2310
+     "1": 2300,
+     "2": 2500
     },
     "hits": 1,
-    "notes": "スキル「/ヘビーアタック/」対応/集束時間：2秒",
+    "notes": "攻撃対象の耐格闘補正を40%減でダメージ計算/スキル「/ヘビーアタック/」対応/集束時間：2秒",
     "staggerValue": null,
     "chargeable": false,
     "special": {
@@ -21228,6 +21308,10 @@
       "mul": 3.6,
       "perHitMul": 1.8,
       "hits": 2
+     },
+     "armorReductionPct": {
+      "attr": "melee",
+      "pct": 40
      }
     },
     "modes": null,
@@ -31580,7 +31664,7 @@
     "attribute": "melee",
     "power": {
      "1": 2300,
-     "2": 2415
+     "2": 2500
     },
     "hits": 1,
     "notes": "",
@@ -31606,33 +31690,33 @@
     "directionMul": {
      "n": 1.0,
      "side": 1.0,
-     "down": 1.6
+     "down": 2.0
     }
    },
    {
-    "name": "頭部バルカン",
+    "name": "ティターニア用頭部バルカン",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 50,
-     "2": 52
+     "1": 80,
+     "2": 90
     },
     "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/よろけ値：2%/頭部補正：1.1倍/脚部・背部補正：1.2倍/シールド補正：0.1倍/拠点補正：0.1倍",
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：7%（15HIT）/頭部補正：1.1倍/脚部・背部補正：1.2倍/シールド補正：0.1倍/拠点補正：0.1倍",
     "magazine": 30,
     "rangeM": 150,
-    "staggerValue": 2,
+    "staggerValue": 7,
     "chargeable": false,
     "special": {},
     "modes": null
    },
    {
-    "name": "ソードオフ・ショットガン",
+    "name": "ティターニア用S・ショットガン",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 150,
-     "2": 157
+     "1": 180,
+     "2": 200
     },
     "hits": 1,
     "notes": "15発同時発射/移動射撃可/よろけ値：35% x15/頭部補正：2.5倍/脚部補正：1.8倍/シールド補正：0.5倍",
@@ -31648,8 +31732,8 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 125,
-     "2": 131
+     "1": 160,
+     "2": 180
     },
     "hits": 1,
     "notes": "移動射撃可/よろけ値：8%（13HIT）",
@@ -31661,18 +31745,18 @@
     "modes": null
    },
    {
-    "name": "シュツルム・ファウストx2",
+    "name": "ティターニア用S・Fx2",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 1500,
-     "2": 1575
+     "1": 1700,
+     "2": 2000
     },
     "hits": 1,
-    "notes": "二発同時発射/移動射撃可/よろけ有/スコープ使用不可/よろけ値：30% x2",
+    "notes": "二発同時発射/移動射撃可/よろけ有/スコープ使用不可/よろけ値：45% x2",
     "magazine": 2,
     "rangeM": 200,
-    "staggerValue": 30,
+    "staggerValue": 45,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -39101,7 +39185,7 @@
      "2": 3200
     },
     "hits": 5,
-    "notes": "射撃時静止/即撃ちよろけ有/集束可/集束時最大5ヒット/集束時ユニット貫通効果有/集束時間：10秒/倍率：0.49倍/よろけ値：80%（50% x5）/局部補正：1.0倍（1.0倍）/シールド補正：1.3倍（1.5倍）",
+    "notes": "射撃時静止/即撃ちよろけ有/集束可/集束時最大5ヒット(225HIT/分)/集束時ユニット貫通効果有/集束時間：10秒/倍率：0.49倍/よろけ値：80%（50% x5）/局部補正：1.0倍（1.0倍）/シールド補正：1.3倍（1.5倍）",
     "rangeM": 500,
     "staggerValue": 80,
     "chargeable": true,
@@ -40499,16 +40583,35 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 2200,
-     "2": 2310,
-     "3": 2420,
-     "4": 2530,
-     "5": 2640
+     "1": 2300,
+     "2": 2500,
+     "3": 2700,
+     "4": 2900,
+     "5": 3100
     },
     "hits": 1,
-    "notes": "移動射撃可/即撃ちよろけ有/よろけ値：10%/局部補正：0.8倍/シールド補正：1.5倍",
-    "rangeM": 350,
-    "staggerValue": 10,
+    "notes": "移動射撃可/即撃ちよろけ有/よろけ値：30%/局部補正：0.8倍/シールド補正：1.5倍",
+    "rangeM": 400,
+    "staggerValue": 30,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "ビーム・バズーカ［改修型］［速射］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 900,
+     "2": 1050,
+     "3": 1200,
+     "4": 1350,
+     "5": 1500
+    },
+    "hits": 2,
+    "notes": "2発連続発射/移動射撃可/よろけ値：35% x2/ビーム・バズーカ［改修型］に付属/武装Lvは機体Lv依存",
+    "rangeM": 400,
+    "staggerValue": 35,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -40518,8 +40621,8 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2200,
-     "2": 2350
+     "1": 2350,
+     "2": 2550
     },
     "hits": 1,
     "notes": "",
@@ -40541,7 +40644,7 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.6
     }
    },
    {
@@ -40553,10 +40656,10 @@
      "2": 165
     },
     "hits": 1,
-    "notes": "移動射撃可/よろけ値：7%（15HIT）/頭部補正：2倍/脚部補正：1.5倍",
+    "notes": "移動射撃可/よろけ値：8%（13HIT）/頭部補正：2倍/脚部補正：1.5倍",
     "magazine": 30,
-    "rangeM": 180,
-    "staggerValue": 7,
+    "rangeM": 200,
+    "staggerValue": 8,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -40583,14 +40686,14 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 1500,
-     "2": 1700
+     "1": 1700,
+     "2": 1900
     },
     "hits": 1,
-    "notes": "機体後方発射/移動射撃可/ブースト射撃可/任意起爆可/全弾起爆or手動後にリロード時間発生/よろけ有/よろけ値：50%/脚部補正：1.4倍",
+    "notes": "機体後方発射/移動射撃可/ブースト射撃可/スキル「遠隔起爆装置［機雷］」対応/任意起爆可/全弾起爆or手動後にリロード時間発生/よろけ有/命中後?秒間鈍化効果付与/よろけ値：65%/脚部補正：1.4倍",
     "magazine": 4,
     "rangeM": 20,
-    "staggerValue": 50,
+    "staggerValue": 65,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -41813,7 +41916,22 @@
     "notes": "局部補正：1.0倍/シールド補正：1.2倍",
     "staggerValue": null,
     "chargeable": false,
-    "special": {},
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      },
+      {
+       "hit": 2,
+       "pct": 60.0
+      },
+      {
+       "hit": 3,
+       "pct": 36.0
+      }
+     ]
+    },
     "modes": null,
     "directionMul": {
      "n": 1.0,
@@ -41830,10 +41948,25 @@
      "2": 2350
     },
     "hits": 1,
-    "notes": "連撃不可/格闘方向によらず強制ダウン",
+    "notes": "格闘方向に関わらず強制ダウン",
     "staggerValue": null,
     "chargeable": false,
-    "special": {},
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      },
+      {
+       "hit": 2,
+       "pct": 60.0
+      },
+      {
+       "hit": 3,
+       "pct": 36.0
+      }
+     ]
+    },
     "modes": null,
     "directionMul": {
      "n": 1.0,
@@ -41842,7 +41975,7 @@
     }
    },
    {
-    "name": "シュツルム・ファウスト",
+    "name": "ザクⅡ（KG）用S・F",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
@@ -41955,7 +42088,7 @@
      "2": 2700
     },
     "hits": 6,
-    "notes": "非集束時移動射撃可/即撃ちよろけ有/集束可/集束中移動可/集束時照射攻撃/集束射撃時静止/集束時最大6ヒット/集束時ユニット貫通効果有/集束時間：10秒/倍率：0.52倍/よろけ値：20%（50% x6）",
+    "notes": "非集束時移動射撃可/即撃ちよろけ有/集束可/集束中移動可/集束時照射攻撃/集束射撃時静止/集束時最大6ヒット(327HIT/分)/集束時ユニット貫通効果有/集束時間：10秒/倍率：0.52倍/よろけ値：20%（50% x6）",
     "rangeM": 500,
     "staggerValue": 20,
     "chargeable": true,
@@ -47497,10 +47630,10 @@
      "2": 350
     },
     "hits": 1,
-    "notes": "移動射撃可/照準誘導効果有/よろけ値：17%（6HIT）",
+    "notes": "移動射撃可/ブースト射撃可/照準誘導効果有/よろけ値：20%（5HIT）",
     "magazine": 16,
     "rangeM": 300,
-    "staggerValue": 17,
+    "staggerValue": 20,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -47514,7 +47647,7 @@
      "2": 150
     },
     "hits": 1,
-    "notes": "移動射撃可/水中時使用不可/ひるみ有/命中対象に炎上デバフ付与/1500固定ダメージ（500x3HIT）/よろけ値：5%",
+    "notes": "移動射撃可/ブースト射撃可/水中時使用不可/ひるみ有/命中対象に炎上デバフ付与/1500固定ダメージ（500x3HIT）/よろけ値：5%",
     "magazine": 16,
     "rangeM": 300,
     "staggerValue": 5,
@@ -49659,7 +49792,7 @@
       },
       {
        "hit": 2,
-       "pct": 70.0
+       "pct": 80.0
       }
      ]
     },
@@ -49671,18 +49804,18 @@
     }
    },
    {
-    "name": "60mmバルカン砲x2",
+    "name": "NG［C装備］用60mmV砲x2",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 110,
-     "2": 130
+     "1": 130,
+     "2": 150
     },
     "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/よろけ値：5%（20HIT）",
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：7%（15HIT）",
     "magazine": 60,
     "rangeM": 250,
-    "staggerValue": 5,
+    "staggerValue": 7,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -49696,9 +49829,9 @@
      "2": 2300
     },
     "hits": 1,
-    "notes": "移動射撃可/よろけ有/よろけ値：30%",
+    "notes": "移動射撃可/よろけ有/よろけ値：60%",
     "rangeM": 350,
-    "staggerValue": 30,
+    "staggerValue": 60,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -49708,14 +49841,14 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 700,
-     "2": 800
+     "1": 800,
+     "2": 900
     },
     "hits": 1,
-    "notes": "移動射撃可/ひるみ有/よろけ値：35%",
+    "notes": "移動射撃可/ひるみ有/よろけ値：45%（3HIT）",
     "magazine": 4,
     "rangeM": 300,
-    "staggerValue": 35,
+    "staggerValue": 45,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -49725,8 +49858,8 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2350,
-     "2": 2500
+     "1": 2600,
+     "2": 2800
     },
     "hits": 1,
     "notes": "＜通常時/NT-D時＞使用可",
@@ -49741,7 +49874,7 @@
       },
       {
        "hit": 2,
-       "pct": 70.0
+       "pct": 80.0
       }
      ]
     },
@@ -49757,14 +49890,18 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2900,
-     "2": 3100
+     "1": 3000,
+     "2": 3200
     },
     "hits": 1,
-    "notes": "＜覚醒時＞使用可",
+    "notes": "＜覚醒時＞使用可/攻撃対象の耐格闘補正を50%減でダメージ計算",
     "staggerValue": null,
     "chargeable": false,
     "special": {
+     "armorReductionPct": {
+      "attr": "melee",
+      "pct": 50
+     },
      "comboCorrection": [
       {
        "hit": 1,
@@ -49772,7 +49909,7 @@
       },
       {
        "hit": 2,
-       "pct": 70.0
+       "pct": 80.0
       }
      ]
     },
@@ -49788,14 +49925,18 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 4500,
-     "2": 5000
+     "1": 5000,
+     "2": 5500
     },
     "hits": 1,
-    "notes": "＜覚醒時＞使用可/連撃不可/射程：350m/大よろけ有/ユニット貫通効果有/攻撃対象の特殊緩衝材系スキル無視/スキル「攻撃姿勢制御」の効果対象外/集束時間：2秒",
+    "notes": "＜覚醒時＞使用可/連撃不可/射程：350m/大よろけ有/ユニット貫通効果有/攻撃対象の特殊緩衝材系スキル無視/攻撃対象の耐格闘補正を50%減でダメージ計算/スキル「攻撃姿勢制御」の効果対象外/集束時間：2秒",
     "staggerValue": null,
     "chargeable": false,
     "special": {
+     "armorReductionPct": {
+      "attr": "melee",
+      "pct": 50
+     },
      "comboCorrection": [
       {
        "hit": 1,
@@ -49803,7 +49944,7 @@
       },
       {
        "hit": 2,
-       "pct": 70.0
+       "pct": 80.0
       }
      ]
     },
@@ -62860,13 +63001,13 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 575,
-     "2": 600
+     "1": 600,
+     "2": 650
     },
-    "hits": 3,
-    "notes": "非集束時3発連続発射/移動射撃可/ASL（自動照準補正）有/集束可/集束時4発連続発射/集束時ひるみ有/集束時間：0.8秒/倍率：1.09倍/よろけ値：20% x3（25% x4）",
+    "hits": 4,
+    "notes": "非集束時4発連続発射/移動射撃可/ASL（自動照準補正）有/集束可/集束時5発連続発射/集束時ひるみ有/集束時間：0.8秒/倍率：1.083倍/よろけ値：25% x4（25% x5）",
     "rangeM": 350,
-    "staggerValue": 20,
+    "staggerValue": 25,
     "chargeable": true,
     "special": {},
     "modes": [
@@ -62874,16 +63015,16 @@
       "key": "normal",
       "label": "非集束",
       "power": {
-       "1": 575,
-       "2": 600
+       "1": 600,
+       "2": 650
       }
      },
      {
       "key": "charged",
       "label": "集束",
       "power": {
-       "1": 625,
-       "2": 650
+       "1": 650,
+       "2": 700
       }
      }
     ]
@@ -62902,8 +63043,8 @@
     "chargeable": false,
     "special": {
      "heavyAttack": {
-      "mul": 3.6,
-      "perHitMul": 0.9,
+      "mul": 4.8,
+      "perHitMul": 1.2,
       "hits": 4
      }
     },
@@ -62923,10 +63064,10 @@
      "2": 90
     },
     "hits": 1,
-    "notes": "二発同時発射/移動射撃可/ブースト射撃可/よろけ値：5% x2",
+    "notes": "二発同時発射/移動射撃可/ブースト射撃可/よろけ値：7% x2",
     "magazine": 60,
-    "rangeM": 200,
-    "staggerValue": 5,
+    "rangeM": 250,
+    "staggerValue": 7,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -62936,11 +63077,11 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 1000,
-     "2": 1100
+     "1": 1300,
+     "2": 1400
     },
     "hits": 1,
-    "notes": "二発同時発射 x2回攻撃/射撃時静止/ひるみ有/照準誘導効果有/よろけ値：35% x2発 x2射",
+    "notes": "二発同時発射 x2回攻撃/射撃時静止/空中射撃可/ひるみ有/照準誘導効果有/よろけ値：35% x2発 x2射",
     "magazine": 4,
     "rangeM": 250,
     "staggerValue": 35,
@@ -62953,14 +63094,14 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 300,
-     "2": 325
+     "1": 350,
+     "2": 375
     },
     "hits": 6,
-    "notes": "二発同時発射 x2回攻撃/射撃時静止/着弾点に1.5秒間持続ダメージ範囲発生(最大6HIT x2)/よろけ値：17% x2発 x2射 x6回",
+    "notes": "二発同時発射 x2回攻撃/射撃時静止/空中射撃可/着弾点に1.5秒間持続ダメージ範囲発生(最大6HIT x2)/よろけ値：20% x2発 x2射 x6回",
     "magazine": 4,
     "rangeM": 250,
-    "staggerValue": 17,
+    "staggerValue": 20,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -62974,10 +63115,10 @@
      "2": 550
     },
     "hits": 1,
-    "notes": "二発同時発射 x2回攻撃/射撃時静止/よろけ有/命中対象に約1秒間鈍化効果付与/よろけ値：5% x2発 x2射",
+    "notes": "二発同時発射 x2回攻撃/射撃時静止/空中射撃可/よろけ有/命中対象に約1秒間鈍化効果付与/よろけ値：20% x2発 x2射",
     "magazine": 4,
     "rangeM": 250,
-    "staggerValue": 5,
+    "staggerValue": 20,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -65962,9 +66103,9 @@
      "1": 1600
     },
     "hits": 1,
-    "notes": "二発同時発射/移動射撃可/スキル「ＺＥＲＯシステム」対応/スキル発動中、ブースト射撃可/即撃ちよろけ有/よろけ値：20% x2",
+    "notes": "二発同時発射/移動射撃可/スキル「ＺＥＲＯシステム」対応/スキル発動中、ブースト射撃可/即撃ちよろけ有/よろけ値：40% x2",
     "rangeM": 400,
-    "staggerValue": 20,
+    "staggerValue": 40,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -65977,9 +66118,9 @@
      "1": 1000
     },
     "hits": 1,
-    "notes": "「リロード」ボタン押下で発動/10秒間使用可/二発同時発射 x2回攻撃(180発/分)/移動射撃可/スキル「ＺＥＲＯシステム」対応/スキル発動中、ブースト射撃可/即撃ちよろけ有/よろけ値：20% x2発 x2射",
+    "notes": "「リロード」ボタン押下で発動/10秒間使用可/二発同時発射 x2回攻撃(180発/分)/移動射撃可/スキル「ＺＥＲＯシステム」対応/スキル発動中、ブースト射撃可/即撃ちよろけ有/よろけ値：40% x2発 x2射",
     "rangeM": 400,
-    "staggerValue": 20,
+    "staggerValue": 40,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -65989,7 +66130,7 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2800
+     "1": 3000
     },
     "hits": 1,
     "notes": "スキル「/空中格闘制御/」対応",
@@ -66008,13 +66149,13 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 110
+     "1": 120
     },
     "hits": 1,
-    "notes": "二発同時発射/移動射撃可/よろけ値：5% x2",
+    "notes": "二発同時発射/移動射撃可/よろけ値：7% x2",
     "magazine": 80,
     "rangeM": 250,
-    "staggerValue": 5,
+    "staggerValue": 7,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -66024,10 +66165,10 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2900
+     "1": 3100
     },
     "hits": 1,
-    "notes": "スキル「ヘビーアタック」対応/スキル「空中格闘制御」対応",
+    "notes": "スキル「ヘビーアタック改」対応/スキル「空中格闘制御」対応",
     "staggerValue": null,
     "chargeable": false,
     "special": {
@@ -66067,9 +66208,9 @@
      "1": 800
     },
     "hits": 4,
-    "notes": "「リロード」ボタン押下で発動/10秒間使用可能/4発連続発射(240発/分)/移動射撃可/よろけ値：25% x4",
+    "notes": "「リロード」ボタン押下で発動/10秒間使用可能/4発連続発射(240発/分)/移動射撃可/よろけ値：35% x4",
     "rangeM": 350,
-    "staggerValue": 25,
+    "staggerValue": 35,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -66082,7 +66223,7 @@
      "1": 8500
     },
     "hits": 2,
-    "notes": "射撃時静止/集束必須/集束中移動可/照射攻撃/最大2ヒット/ユニット貫通効果有/集束時間：1秒/よろけ値：200% x2",
+    "notes": "射撃時静止/集束必須/集束中移動可/照射攻撃/最大2ヒット/ユニット貫通効果有/集束時間：1秒/よろけ値：200% x2&/使用中に受けた射撃攻撃のダメージリアクション1段階軽減br()射撃属性被ダメージ？%軽減/受けた射撃攻撃のよろけ値？%軽減",
     "rangeM": 150,
     "staggerValue": 200,
     "chargeable": true,
@@ -73144,24 +73285,43 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.5
     }
    },
    {
-    "name": "ハンド・グレネードZ［強化］",
+    "name": "陸戦高機動型ザク用H・G",
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 1750,
-     "2": 1837,
-     "3": 1925,
-     "4": 2012
+     "1": 1900,
+     "2": 2100,
+     "3": 2300,
+     "4": 2500
     },
     "hits": 1,
-    "notes": "移動射撃可/ジャンプ射撃可/ひるみ有/よろけ値：0%",
+    "notes": "移動射撃可/ジャンプ射撃可/ひるみ有/よろけ値：20%",
     "magazine": 3,
     "rangeM": 150,
-    "staggerValue": 0,
+    "staggerValue": 20,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "陸戦高機動型ザク用クラッカー",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 1600,
+     "2": 1700,
+     "3": 1800,
+     "4": 1900
+    },
+    "hits": 1,
+    "notes": "移動射撃可/ブースト射撃可/よろけ有/よろけ値：10%",
+    "magazine": 1,
+    "rangeM": 150,
+    "staggerValue": 10,
     "chargeable": false,
     "special": {},
     "modes": null
