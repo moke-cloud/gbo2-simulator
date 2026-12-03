@@ -1,5 +1,5 @@
 {
- "version": "hb937543d6045",
+ "version": "heceeab42d31f",
  "source": "atwiki battle-operation2 機体ページ武装表 (parse_ms_weapons.py 自動抽出)。属性=table_weapon_* div id、連撃/格闘方向補正=機体ページ表、備考は原文保全。",
  "weapons": {
   "ブルーディスティニー2号機": [
@@ -42072,9 +42072,25 @@
      "2": 250
     },
     "hits": 1,
-    "notes": "二発同時発射/移動射撃可/よろけ値：13% x2",
+    "notes": "二発同時発射/移動射撃可/よろけ値：18% x2",
     "rangeM": 250,
-    "staggerValue": 13,
+    "staggerValue": 18,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "メガ粒子砲x2［リミッター解除］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 900,
+     "2": 1000
+    },
+    "hits": 1,
+    "notes": "リロードボタン押下で発動/10秒間使用可/二発同時発射 x2回攻撃/移動射撃可/よろけ有/ASL（自動照準補正）有/よろけ値：10% x2発 x2射",
+    "rangeM": 300,
+    "staggerValue": 10,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -42088,9 +42104,9 @@
      "2": 2700
     },
     "hits": 6,
-    "notes": "非集束時移動射撃可/即撃ちよろけ有/集束可/集束中移動可/集束時照射攻撃/集束射撃時静止/集束時最大6ヒット(327HIT/分)/集束時ユニット貫通効果有/集束時間：10秒/倍率：0.52倍/よろけ値：20%（50% x6）",
+    "notes": "非集束時移動射撃可/即撃ちよろけ有/集束可/集束中移動可/集束時照射攻撃/集束射撃時静止/集束時最大6ヒット(327HIT/分)/集束時ユニット貫通効果有/集束時間：10秒/倍率：0.52倍/よろけ値：60%（65% x6）",
     "rangeM": 500,
-    "staggerValue": 20,
+    "staggerValue": 60,
     "chargeable": true,
     "special": {},
     "modes": [
@@ -42140,7 +42156,7 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.6
+     "down": 1.8
     }
    }
   ],
@@ -80901,6 +80917,94 @@
     "directionMul": {
      "n": 1.0
     }
+   }
+  ],
+  "マヒロー": [
+   {
+    "name": "脚部クロー",
+    "category": "melee",
+    "attribute": "melee",
+    "power": {
+     "1": 4000
+    },
+    "hits": 1,
+    "notes": "吹き飛ばしダウン有/スキル「空中格闘制御」対応/攻撃対象の特殊緩衝材系スキル無視",
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0
+    }
+   },
+   {
+    "name": "矢じり型グレネード",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 1300
+    },
+    "hits": 3,
+    "notes": "3発連続発射/移動射撃可/ひるみ有/よろけ値：65% x3",
+    "magazine": 3,
+    "rangeM": 250,
+    "staggerValue": 65,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "矢じり型グレネード［リミッター解除］",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 200
+    },
+    "hits": 1,
+    "notes": "リロードボタン押下で発動/10秒間使用可/移動射撃可/ブースト射撃可/よろけ値：10%（10HIT）",
+    "magazine": null,
+    "rangeM": null,
+    "staggerValue": 10,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "T状防楯内蔵メガ粒子砲［照射］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 800
+    },
+    "hits": 10,
+    "notes": "射撃時静止/空中射撃可/集束必須/集束中移動可/照射攻撃/最大10ヒット/ユニット貫通効果有/集束時間：2.5秒/よろけ値：65% x10",
+    "rangeM": 500,
+    "staggerValue": 65,
+    "chargeable": true,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "複合センサーアレイ",
+    "category": "shooting",
+    "attribute": "special",
+    "power": {
+     "1": 0
+    },
+    "hits": 1,
+    "notes": "移動射撃可/ブースト射撃可/射撃属性与ダメージ＋7.5%/射撃属性ダメージリアクション1段階上昇/自身のみが視認可能なスポット効果付与/リロード時間?%短縮/オーバーヒート復帰時間?%短縮/効果時間：15秒/よろけ値：0%",
+    "rangeM": 450,
+    "staggerValue": 0,
+    "chargeable": false,
+    "special": {},
+    "modes": null
    }
   ]
  }
