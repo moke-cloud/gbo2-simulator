@@ -1,5 +1,5 @@
 {
- "version": "hcc710f95b8e8",
+ "version": "h244507a00014",
  "source": "atwiki battle-operation2 機体ページ武装表 (parse_ms_weapons.py 自動抽出)。属性=table_weapon_* div id、連撃/格闘方向補正=機体ページ表、備考は原文保全。",
  "weapons": {
   "ブルーディスティニー2号機": [
@@ -40609,7 +40609,7 @@
      "5": 1500
     },
     "hits": 2,
-    "notes": "2発連続発射/移動射撃可/よろけ値：35% x2/ビーム・バズーカ［改修型］に付属/武装Lvは機体Lv依存",
+    "notes": "2発連続発射(200発/分)/移動射撃可/よろけ値：35% x2/ビーム・バズーカ［改修型］に付属/武装Lvは機体Lv依存",
     "rangeM": 400,
     "staggerValue": 35,
     "chargeable": false,
@@ -59075,7 +59075,7 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.4
     }
    },
    {
@@ -59126,33 +59126,65 @@
    },
    {
     "name": "有線式ハンド［サーベル右］",
-    "category": "shooting",
-    "attribute": "beam",
+    "category": "melee",
+    "attribute": "melee",
     "power": {
      "1": 2700
     },
     "hits": 1,
-    "notes": "Eパック式弾数所持/約0.5秒長押しでロックオン/高速移動中にロックオン＆射出可/よろけ有/ユニット貫通効果有/よろけ値：20%",
+    "notes": "Eパック式弾数所持/約0.5秒長押しでロックオン/高速移動中にロックオン＆射出可/よろけ有/ユニット貫通効果有/攻撃対象が空中にいる場合、大よろけ有/よろけ値：20%",
     "rangeM": 250,
     "staggerValue": 20,
     "chargeable": false,
-    "special": {},
-    "modes": null
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      },
+      {
+       "hit": 2,
+       "pct": 60.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0,
+     "side": 0.75,
+     "down": 1.4
+    }
    },
    {
     "name": "有線式ハンド［サーベル左］",
-    "category": "shooting",
-    "attribute": "beam",
+    "category": "melee",
+    "attribute": "melee",
     "power": {
      "1": 2700
     },
     "hits": 1,
-    "notes": "Eパック式弾数所持/約0.5秒長押しでロックオン/高速移動中にロックオン＆射出可/よろけ有/ユニット貫通効果有/よろけ値：20%",
+    "notes": "Eパック式弾数所持/約0.5秒長押しでロックオン/高速移動中にロックオン＆射出可/よろけ有/ユニット貫通効果有/攻撃対象が空中にいる場合、大よろけ有/よろけ値：20%",
     "rangeM": 250,
     "staggerValue": 20,
     "chargeable": false,
-    "special": {},
-    "modes": null
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      },
+      {
+       "hit": 2,
+       "pct": 60.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0,
+     "side": 0.75,
+     "down": 1.4
+    }
    },
    {
     "name": "有線式大型ファンネル［速射］",
@@ -80810,113 +80842,19 @@
   ],
   "ファントムガンダム": [
    {
-    "name": "ビーム・スナイパー・ライフル",
+    "name": "BバスターB[Gモード][照射]",
     "category": "shooting",
     "attribute": "beam",
-    "power": {
-     "1": 1850,
-     "2": 2000,
-     "3": 2150,
-     "4": 2300
-    },
-    "hits": 1,
-    "notes": "射撃時静止/よろけ有/よろけ値：10%/局部補正：1.4倍/シールド補正：0.8倍",
-    "magazine": 2,
-    "rangeM": 850,
-    "staggerValue": 10,
-    "chargeable": false,
-    "special": {},
-    "modes": null
-   },
-   {
-    "name": "B・スナイパー・ライフル［照射］",
-    "category": "shooting",
-    "attribute": "beam",
-    "power": {
-     "1": 350,
-     "2": 375,
-     "3": 400,
-     "4": 425
-    },
-    "hits": 5,
-    "notes": "射撃時静止/照射攻撃/最大5ヒット(327ヒット/分)/ひるみ有/ユニット貫通効果有/よろけ値：20% x5/ビーム・スナイパー・ライフルに付属/武装Lvは機体Lv依存",
-    "rangeM": 850,
-    "staggerValue": 20,
-    "chargeable": false,
-    "special": {},
-    "modes": null
-   },
-   {
-    "name": "マゼラ・トップ砲",
-    "category": "shooting",
-    "attribute": "ballistic",
-    "power": {
-     "1": 1625,
-     "2": 1706,
-     "3": 1787,
-     "4": 1868
-    },
-    "hits": 1,
-    "notes": "射撃時静止/大よろけ有/局部補正：1.0倍/シールド補正：1.5倍",
-    "magazine": 6,
-    "rangeM": 500,
-    "staggerValue": null,
-    "chargeable": false,
-    "special": {},
-    "modes": null
-   },
-   {
-    "name": "打撃",
-    "category": "melee",
-    "attribute": "melee",
-    "power": {
-     "1": 1000,
-     "2": 1050,
-     "3": 1100,
-     "4": 1150,
-     "5": 1200,
-     "6": 1250
-    },
-    "hits": 1,
-    "notes": "局部補正：1.2倍/シールド補正：0.7倍/拠点補正：0.1倍",
-    "staggerValue": null,
-    "chargeable": false,
-    "special": {
-     "comboCorrection": [
-      {
-       "hit": 1,
-       "pct": 100.0
-      }
-     ]
-    },
-    "modes": null,
-    "directionMul": {
-     "n": 1.0
-    }
-   },
-   {
-    "name": "副兵装1",
-    "category": "melee",
-    "attribute": "melee",
     "power": {
      "1": 1100
     },
     "hits": 1,
-    "notes": "",
+    "notes": "射撃時静止/ひるみ/即撃ちよろけ有/集束必須/集束時よろけ有/集束時間：0.8秒/倍率：?倍/よろけ値：?%（?HIT）",
+    "rangeM": 400,
     "staggerValue": null,
-    "chargeable": false,
-    "special": {
-     "comboCorrection": [
-      {
-       "hit": 1,
-       "pct": 100.0
-      }
-     ]
-    },
-    "modes": null,
-    "directionMul": {
-     "n": 1.0
-    }
+    "chargeable": true,
+    "special": {},
+    "modes": null
    }
   ],
   "マヒロー": [
