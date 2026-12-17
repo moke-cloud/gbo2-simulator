@@ -1,5 +1,5 @@
 {
- "version": "hc421a75985d1",
+ "version": "heca52a8874fc",
  "source": "atwiki battle-operation2 機体ページ武装表 (parse_ms_weapons.py 自動抽出)。属性=table_weapon_* div id、連撃/格闘方向補正=機体ページ表、備考は原文保全。",
  "weapons": {
   "ブルーディスティニー2号機": [
@@ -77338,7 +77338,7 @@
      "1": 3000
     },
     "hits": 8,
-    "notes": "移動射撃可/空中射撃可/即撃ちよろけ有/非集束時ASL（自動照準補正）有/集束可/集束射撃時静止/集束中移動可/集束時照射攻撃/最大8ヒット(360HIT/秒)/集束時ユニット貫通効果有/集束時間：2秒/倍率：2.67倍/よろけ値：25%（50% x8）",
+    "notes": "移動射撃可/空中射撃可/即撃ちよろけ有/非集束時ASL（自動照準補正）有/集束可/集束射撃時静止/集束中移動可/集束時照射攻撃/最大8ヒット(360HIT/秒)/集束時ユニット貫通効果有/集束時間：2秒/倍率：0.267倍/よろけ値：25%（50% x8）",
     "rangeM": 350,
     "staggerValue": 25,
     "chargeable": true,
@@ -81518,6 +81518,145 @@
     "magazine": 6,
     "rangeM": 300,
     "staggerValue": 25,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   }
+  ],
+  "F90［NGタイプ］": [
+   {
+    "name": "マルチプル・B・W［Rモード］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 2900
+    },
+    "hits": 9,
+    "notes": "移動射撃可/スキル「リンクショット」対応/スキル発動中かつ非集束時、ブースト射撃可/空中射撃可/即撃ちよろけ有/非集束時ASL（自動照準補正）有/集束可/集束射撃時静止/集束中移動可/集束時照射攻撃/最大9ヒット/集束時ユニット貫通効果有/集束時攻撃対象の特殊緩衝材系スキル無視/集束時シールドHP無視/集束時間：2秒/倍率：0.207倍/よろけ値：65%（65% x9）",
+    "rangeM": 350,
+    "staggerValue": 65,
+    "chargeable": true,
+    "special": {},
+    "modes": [
+     {
+      "key": "normal",
+      "label": "非集束",
+      "power": {
+       "1": 2900
+      }
+     },
+     {
+      "key": "charged",
+      "label": "集束",
+      "power": {
+       "1": 600
+      }
+     }
+    ]
+   },
+   {
+    "name": "マルチプル・B・W［Sモード］",
+    "category": "melee",
+    "attribute": "melee",
+    "power": {
+     "1": 3300
+    },
+    "hits": 1,
+    "notes": "スキル「/空中格闘制御/」対応/自機の機体HPが50%以上ある場合、追加ダメージ発生/追加ダメージは固定値1000/自機の機体HPが50%以上ある場合、攻撃対象のシールドHP無視/装備中タッチパッド押下でスキル「/アクティブガード/」LV3に近しい効果を発揮/ガード体勢中は被ダメージ－70%/ガード体勢中、前方からの格闘攻撃を受けた場合、対象をはじかれ状態にする",
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      },
+      {
+       "hit": 2,
+       "pct": 80.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0,
+     "side": 0.75,
+     "down": 1.5
+    }
+   },
+   {
+    "name": "［NGタイプ］用頭部バルカンx2",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 130
+    },
+    "hits": 1,
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：8%（13HIT）",
+    "magazine": 80,
+    "rangeM": 200,
+    "staggerValue": 8,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "マシンキャノンx2",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 120
+    },
+    "hits": 1,
+    "notes": "二発同時発射/移動射撃可/よろけ値：6% x2",
+    "magazine": 50,
+    "rangeM": 300,
+    "staggerValue": 6,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "［NGタイプ］用B・ライフル",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 1200
+    },
+    "hits": 1,
+    "notes": "移動射撃可/スキル「リンクショット」対応/スキル発動中、ブースト射撃可/ASL（自動照準補正）有/よろけ値：35%（3HIT）",
+    "rangeM": 325,
+    "staggerValue": 35,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "ヒルトファンネルx6［射出］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 150
+    },
+    "hits": 1,
+    "notes": "24回攻撃/約0.5秒長押しでロックオン/移動射撃可/高速移動中にロックオン＆射出可/ユニット貫通効果有/よろけ値：10% x24",
+    "rangeM": 300,
+    "staggerValue": 10,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "ヒルトファンネルx6［照射］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 400
+    },
+    "hits": 4,
+    "notes": "6発同時発射/照射攻撃/最大4ヒット/約0.5秒長押しでロックオン/移動射撃可/高速移動中にロックオン＆射出可/ひるみ有/ユニット貫通効果有/よろけ値：20% x6発 x4射",
+    "rangeM": 300,
+    "staggerValue": 20,
     "chargeable": false,
     "special": {},
     "modes": null
