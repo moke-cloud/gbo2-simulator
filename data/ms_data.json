@@ -1,5 +1,5 @@
 {
-  "version": "h37c21e3b7992",
+  "version": "hc9e7119735a2",
   "totalMS": 608,
   "msList": [
     {
@@ -83814,17 +83814,68 @@
           "thruster": 70,
           "turn_speed_ground": 54.0,
           "turn_speed_space": 63.0
+        },
+        "2": {
+          "cost": 500,
+          "hp": 19000,
+          "ballistic_armor": 20,
+          "beam_armor": 27,
+          "melee_armor": 7,
+          "shooting_correction": 35,
+          "melee_correction": 22,
+          "speed": 115,
+          "boost_speed": 190,
+          "thruster": 70,
+          "turn_speed_ground": 54.0,
+          "turn_speed_space": 63.0
+        },
+        "3": {
+          "cost": 550,
+          "hp": 21000,
+          "ballistic_armor": 22,
+          "beam_armor": 29,
+          "melee_armor": 9,
+          "shooting_correction": 40,
+          "melee_correction": 25,
+          "speed": 120,
+          "boost_speed": 190,
+          "thruster": 70,
+          "turn_speed_ground": 54.0,
+          "turn_speed_space": 63.0
+        },
+        "4": {
+          "cost": 600,
+          "hp": 23000,
+          "ballistic_armor": 24,
+          "beam_armor": 31,
+          "melee_armor": 11,
+          "shooting_correction": 45,
+          "melee_correction": 28,
+          "speed": 120,
+          "boost_speed": 190,
+          "thruster": 70,
+          "turn_speed_ground": 54.0,
+          "turn_speed_space": 63.0
         }
       },
       "slots": {
         "close": {
-          "1": 11
+          "1": 11,
+          "2": 12,
+          "3": 13,
+          "4": 14
         },
         "mid": {
-          "1": 12
+          "1": 12,
+          "2": 14,
+          "3": 16,
+          "4": 18
         },
         "long": {
-          "1": 13
+          "1": 13,
+          "2": 15,
+          "3": 17,
+          "4": 19
         }
       },
       "skills": [
@@ -83889,42 +83940,78 @@
           "skill_name": "シールド構造強化 Lv1",
           "effect": "シールドHPが100増加",
           "ms_levels": [
-            1
-          ]
+            1,
+            2,
+            3,
+            4
+          ],
+          "variants": {
+            "4": {
+              "lv": "Lv2",
+              "effect": "シールドHPが200増加"
+            }
+          }
         },
         {
           "skill_name": "複合拡張パーツスロット Lv1",
           "effect": "近・中・遠のパーツスロットが1スロずつ増加",
           "ms_levels": [
-            1
-          ]
+            1,
+            2,
+            3,
+            4
+          ],
+          "variants": {
+            "4": {
+              "lv": "Lv2",
+              "effect": "近・中・遠のパーツスロットが2スロずつ増加"
+            }
+          }
         },
         {
           "skill_name": "AD-FCS Lv1",
           "effect": "射撃補正が1増加",
           "ms_levels": [
-            1
-          ]
+            1,
+            2,
+            3,
+            4
+          ],
+          "variants": {
+            "4": {
+              "lv": "Lv2",
+              "effect": "射撃補正が2増加"
+            }
+          }
         },
         {
           "skill_name": "耐ビーム装甲補強 Lv1",
           "effect": "耐ビーム補正が1増加",
           "ms_levels": [
-            1
+            1,
+            2,
+            3,
+            4
           ]
         },
         {
           "skill_name": "シールド構造強化 Lv4",
           "effect": "シールドHPが1000増加",
           "ms_levels": [
-            1
+            1,
+            2,
+            3,
+            4
           ]
         },
         {
           "skill_name": "AD-FCS Lv3",
           "effect": "射撃補正が4増加",
           "ms_levels": [
-            1
+            1,
+            2,
+            3,
+            4
           ]
         }
       ],
