@@ -1,5 +1,5 @@
 {
- "version": "h1ec06b758961",
+ "version": "hc57317691ed7",
  "source": "atwiki battle-operation2 機体ページ武装表 (parse_ms_weapons.py 自動抽出)。属性=table_weapon_* div id、連撃/格闘方向補正=機体ページ表、備考は原文保全。",
  "weapons": {
   "ブルーディスティニー2号機": [
@@ -44220,8 +44220,8 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 550,
-     "2": 575
+     "1": 600,
+     "2": 700
     },
     "hits": 1,
     "notes": "二発同時発射/移動射撃可/即撃ちよろけ有/よろけ値：10% x2",
@@ -44236,8 +44236,8 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 1750,
-     "2": 1850
+     "1": 1850,
+     "2": 2000
     },
     "hits": 1,
     "notes": "",
@@ -44256,14 +44256,14 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 90,
-     "2": 94
+     "1": 100,
+     "2": 110
     },
     "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/よろけ値：7%（15HIT）",
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：8%（13HIT）",
     "magazine": 20,
     "rangeM": 150,
-    "staggerValue": 7,
+    "staggerValue": 8,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -44273,13 +44273,13 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 250,
-     "2": 315
+     "1": 340,
+     "2": 380
     },
     "hits": 6,
-    "notes": "6発連続発射/射撃時静止/ASL（自動照準補正）有/ひるみ有/よろけ値：17% x6",
+    "notes": "6発連続発射(400発/分)/射撃時静止/ASL（自動照準補正）有/ひるみ有/よろけ値：20% x6",
     "rangeM": 300,
-    "staggerValue": 17,
+    "staggerValue": 20,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -44289,8 +44289,8 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2000,
-     "2": 2150
+     "1": 2200,
+     "2": 2400
     },
     "hits": 1,
     "notes": "連撃不可",
@@ -66602,7 +66602,7 @@
      "1": 3000
     },
     "hits": 3,
-    "notes": "移動射撃可/スキル「シューティングブースト」対応/スキル発動中、ブースト射撃可/非集束時よろけ有/集束可/集束時3発連続発射/集束時ダメージリアクション無/集束時ASL（自動照準補正）有/集束時間：1.5秒/倍率：0.5倍/よろけ値：25%（55% x3）",
+    "notes": "移動射撃可/スキル「シューティングブースト」対応/スキル発動中、ブースト射撃可/非集束時よろけ有/集束可/集束時3発連続発射/集束時ダメージリアクション無/集束時ASL（自動照準補正）有/集束時間：1.5秒/倍率：0.533倍/よろけ値：25%（65% x3）",
     "rangeM": 400,
     "staggerValue": 25,
     "chargeable": true,
@@ -66619,7 +66619,7 @@
       "key": "charged",
       "label": "集束",
       "power": {
-       "1": 1500
+       "1": 1600
       }
      }
     ]
@@ -66662,10 +66662,10 @@
      "1": 65
     },
     "hits": 1,
-    "notes": "二発同時発射/移動射撃可/ブースト射撃可/よろけ値：4% x2",
+    "notes": "二発同時発射/移動射撃可/ブースト射撃可/よろけ値：5% x2",
     "magazine": 50,
     "rangeM": 250,
-    "staggerValue": 4,
+    "staggerValue": 5,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -66722,7 +66722,7 @@
     "directionMul": {
      "n": 2.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.4
     }
    },
    {
@@ -66733,9 +66733,9 @@
      "1": 2000
     },
     "hits": 5,
-    "notes": "射撃時静止/空中射撃可/集束必須/集束中移動可/照射攻撃/最大5ヒット/集束時ユニット貫通効果有/集束時間：2.5秒/よろけ値：50% x5",
+    "notes": "射撃時静止/空中射撃可/集束必須/集束中移動可/照射攻撃/最大5ヒット/集束時ユニット貫通効果有/集束時間：2秒/よろけ値：65% x5",
     "rangeM": 450,
-    "staggerValue": 50,
+    "staggerValue": 65,
     "chargeable": true,
     "special": {},
     "modes": null
