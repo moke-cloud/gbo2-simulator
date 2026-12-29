@@ -1,5 +1,5 @@
 {
- "version": "hc57317691ed7",
+ "version": "h453e8eb443c5",
  "source": "atwiki battle-operation2 機体ページ武装表 (parse_ms_weapons.py 自動抽出)。属性=table_weapon_* div id、連撃/格闘方向補正=機体ページ表、備考は原文保全。",
  "weapons": {
   "ブルーディスティニー2号機": [
@@ -17918,7 +17918,7 @@
     "directionMul": {
      "n": 1.0,
      "side": 0.75,
-     "down": 1.3
+     "down": 1.45
     }
    },
    {
@@ -17926,10 +17926,10 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 1000,
-     "2": 1150,
-     "3": 1300,
-     "4": 1450
+     "1": 1200,
+     "2": 1400,
+     "3": 1600,
+     "4": 1800
     },
     "hits": 1,
     "notes": "射撃時静止/よろけ値：35%",
@@ -17945,16 +17945,16 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 500,
-     "2": 525,
-     "3": 550,
-     "4": 575
+     "1": 600,
+     "2": 750,
+     "3": 900,
+     "4": 1050
     },
     "hits": 1,
-    "notes": "移動射撃可/ひるみ有/よろけ値：35%",
+    "notes": "移動射撃可/ひるみ有/よろけ値：50%",
     "magazine": 4,
-    "rangeM": 250,
-    "staggerValue": 35,
+    "rangeM": 300,
+    "staggerValue": 50,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -17964,15 +17964,15 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 750,
-     "2": 800,
-     "3": 900,
-     "4": 1000
+     "1": 800,
+     "2": 950,
+     "3": 1100,
+     "4": 1250
     },
     "hits": 1,
-    "notes": "三発同時発射/移動射撃可/よろけ有/よろけ値：3% x3",
+    "notes": "三発同時発射/移動射撃可/よろけ有/よろけ値：20% x3",
     "rangeM": 300,
-    "staggerValue": 3,
+    "staggerValue": 20,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -51877,11 +51877,11 @@
     "category": "shooting",
     "attribute": "beam",
     "power": {
-     "1": 1200,
-     "2": 1350
+     "1": 1400,
+     "2": 1600
     },
     "hits": 2,
-    "notes": "非集束時2発連続発射/移動射撃可/ひるみ有/集束可/集束時よろけ有/集束時間：2秒/倍率：2.25倍/よろけ値：50% x2（50%）",
+    "notes": "非集束時2発連続発射/移動射撃可/ひるみ有/集束可/集束時よろけ有/集束時間：1.5秒/倍率：2.07倍/よろけ値：50% x2（70%）",
     "rangeM": 350,
     "staggerValue": 50,
     "chargeable": true,
@@ -51891,16 +51891,16 @@
       "key": "normal",
       "label": "非集束",
       "power": {
-       "1": 1200,
-       "2": 1350
+       "1": 1400,
+       "2": 1600
       }
      },
      {
       "key": "charged",
       "label": "集束",
       "power": {
-       "1": 2700,
-       "2": 2850
+       "1": 2900,
+       "2": 3100
       }
      }
     ]
@@ -51910,8 +51910,8 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2200,
-     "2": 2400
+     "1": 2350,
+     "2": 2550
     },
     "hits": 1,
     "notes": "",
@@ -51940,10 +51940,10 @@
      "2": 110
     },
     "hits": 1,
-    "notes": "移動射撃可/ブースト射撃可/よろけ値：6%（17HIT）",
+    "notes": "移動射撃可/ブースト射撃可/よろけ値：7%（15HIT）",
     "magazine": 60,
     "rangeM": 200,
-    "staggerValue": 6,
+    "staggerValue": 7,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -51953,8 +51953,8 @@
     "category": "melee",
     "attribute": "melee",
     "power": {
-     "1": 2350,
-     "2": 2500
+     "1": 2450,
+     "2": 2650
     },
     "hits": 1,
     "notes": "",
@@ -51979,14 +51979,14 @@
     "category": "shooting",
     "attribute": "ballistic",
     "power": {
-     "1": 1400,
-     "2": 1500
+     "1": 1500,
+     "2": 1650
     },
     "hits": 1,
-    "notes": "二発同時発射/移動射撃可/よろけ有/よろけ値：25% x2",
+    "notes": "二発同時発射/移動射撃可/よろけ有/よろけ値：35% x2",
     "magazine": 2,
     "rangeM": 200,
-    "staggerValue": 25,
+    "staggerValue": 35,
     "chargeable": false,
     "special": {},
     "modes": null
@@ -81171,7 +81171,7 @@
     }
    },
    {
-    "name": "Bバスター［[Gモード］［照射］",
+    "name": "Bバスター［Gモード］［照射］",
     "category": "shooting",
     "attribute": "beam",
     "power": {
