@@ -1,5 +1,5 @@
 {
- "version": "h778dd5103f0c",
+ "version": "h7ee7c31ee1f3",
  "source": "atwiki battle-operation2 機体ページ武装表 (parse_ms_weapons.py 自動抽出)。属性=table_weapon_* div id、連撃/格闘方向補正=機体ページ表、備考は原文保全。",
  "weapons": {
   "ブルーディスティニー2号機": [
@@ -81813,6 +81813,217 @@
     "rangeM": 300,
     "form": "alt",
     "staggerValue": 25,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   }
+  ],
+  "∀ガンダム": [
+   {
+    "name": "胸部ミサイルx6",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 500
+    },
+    "hits": 6,
+    "notes": "6発連続発射/移動射撃可/ブースト射撃可/よろけ有/よろけ値：?%（?HIT）/スキル「IFBD制御機構（∀）」対応/スキル発動中、攻撃対象の耐実弾補正を？%減でダメージ計算",
+    "magazine": 6,
+    "rangeM": 275,
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "ガンダム・ハンマー",
+    "category": "melee",
+    "attribute": "melee",
+    "power": {
+     "1": 3400
+    },
+    "hits": 1,
+    "notes": "格闘方向に関わらず強制ダウン/スキル「空中格闘制御」対応/攻撃対象のHPが50%以上の時、追加ダメージ発生/追加ダメージは、固定値？",
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0
+    }
+   },
+   {
+    "name": "∀ガンダム用B・ライフル［速射］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 700
+    },
+    "hits": 3,
+    "notes": "3発連続発射/移動射撃可/スキル「IFBD制御機構（∀）」対応/スキル発動中、ブースト射撃可/ASL（自動照準補正）有/よろけ値：?% x3",
+    "rangeM": 300,
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "胸部ビーム・キャノンx2",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 1200
+    },
+    "hits": 1,
+    "notes": "二発同時発射/移動射撃可/攻撃対象の特殊緩衝材系スキル無視/攻撃対象のシールドHP無視/よろけ値：？% x2",
+    "rangeM": 250,
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "ビーム・サーベルx2［防御］",
+    "category": "melee",
+    "attribute": "melee",
+    "power": {
+     "1": 0
+    },
+    "hits": 1,
+    "notes": "∀ガンダム用シールド破損後に使用可/使用中静止/最大?ヒット/連撃不可/キャンセル不可/サーベル部分への射撃攻撃の被ダメージ＆リアクション＆よろけ値無効化/サーベル部分への格闘攻撃を弾く/使用時格闘判定力低下",
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0
+    }
+   }
+  ],
+  "ターンX": [
+   {
+    "name": "ミニチュアクロー［射出］",
+    "category": "melee",
+    "attribute": "melee",
+    "power": {
+     "1": 1400
+    },
+    "hits": 1,
+    "notes": "射撃時静止/連撃不可/大よろけ有/スキル「空中格闘制御」対応",
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0
+    }
+   },
+   {
+    "name": "溶断破砕マニピュレーター［打突］",
+    "category": "melee",
+    "attribute": "melee",
+    "power": {
+     "1": 1100
+    },
+    "hits": 1,
+    "notes": "連撃不可/スキル「空中格闘制御」対応/IF展開［防御］発動中、追加ダメージ発生/追加ダメージは固定値？/スキル「IFBD制御機構（X）」対応/スキル発動中、以下の兎効果を発揮/・攻撃対象の耐格闘補正を10%減でダメージ計算/・与ダメージ15%分の機体＆部位HP回復",
+    "staggerValue": null,
+    "chargeable": false,
+    "special": {
+     "armorReductionPct": {
+      "attr": "melee",
+      "pct": 10
+     },
+     "comboCorrection": [
+      {
+       "hit": 1,
+       "pct": 100.0
+      }
+     ]
+    },
+    "modes": null,
+    "directionMul": {
+     "n": 1.0
+    }
+   },
+   {
+    "name": "バズーカ",
+    "category": "shooting",
+    "attribute": "ballistic",
+    "power": {
+     "1": 1800
+    },
+    "hits": 2,
+    "notes": "2発連続発射/移動射撃可/装弾数が2発以下の場合、ブースト射撃可/よろけ有/よろけ値：50% x2/スキル「IFBD制御機構（X）」対応/スキル発動かつ月光蝶中、ブースト射撃可",
+    "magazine": 6,
+    "rangeM": 300,
+    "staggerValue": 50,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "ビーム・ライフル",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 1000
+    },
+    "hits": 1,
+    "notes": "移動射撃可/スラスター未使用時からの高速移動中、ブースト射撃可/ASL（自動照準補正）有/よろけ値：35%",
+    "rangeM": 300,
+    "staggerValue": 35,
+    "chargeable": false,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "3連装ビーム投射システム［照射］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 1200
+    },
+    "hits": 6,
+    "notes": "射撃時静止/空中射撃可/集束必須/集束中移動可/照射攻撃/最大6ヒット/ユニット貫通効果有/集束時間：1.5秒/よろけ値：65% x6/スキル「IFBD制御機構（X）」対応/スキル発動中、以下の効果を発揮/・攻撃対象の耐ビーム補正を19減でダメージ計算/・攻撃対象のシールドHP無視",
+    "rangeM": 400,
+    "staggerValue": 65,
+    "chargeable": true,
+    "special": {},
+    "modes": null
+   },
+   {
+    "name": "IF展開［防御］",
+    "category": "shooting",
+    "attribute": "beam",
+    "power": {
+     "1": 0
+    },
+    "hits": 1,
+    "notes": "移動射撃可/ブースト射撃可/ビーム属性射撃被ダメージ40%軽減/ビーム属性射撃よろけ値を60%かつ小数点以下切り捨てで計算/ビーム属性射撃ダメージリアクション1段階軽減/兵装選択中かつ前方から受けた攻撃のみ、全ての射撃属性のダメージリアクションを無効化する/効果時間：13秒/よろけ値：0%/スキル「IFBD制御機構（X）」対応/スキル発動中、効果時間4秒延長",
+    "rangeM": 0,
+    "staggerValue": 0,
     "chargeable": false,
     "special": {},
     "modes": null
